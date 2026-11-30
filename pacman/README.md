@@ -10,7 +10,6 @@ Jogo criado com base no tutorial: [How to make Pacman in Godot 4 (Complete Tutor
   - Menu principal 
   - Tela de ajuda para mostrar controles de jogo 
   - Tela de pause
-    
 - Salvar pontuação + Nick de jogador
 - 3 levels
 
