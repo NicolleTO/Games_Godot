@@ -127,9 +127,9 @@ anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
 offset_left = -360.0
-offset_top = -56.0
+offset_top = -99.0
 offset_right = 360.0
-offset_bottom = 17.0
+offset_bottom = -26.0
 grow_horizontal = 2
 text = "AJUDA"
 label_settings = SubResource("LabelSettings_yf55o")
@@ -144,9 +144,9 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -360.0
-offset_top = -28.0
+offset_top = 75.0
 offset_right = 360.0
-offset_bottom = 45.0
+offset_bottom = 148.0
 grow_horizontal = 2
 grow_vertical = 2
 text = "Marque 11 pontos para vencer!"
@@ -161,10 +161,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -248.0
-offset_top = -132.0
-offset_right = 232.0
-offset_bottom = -28.0
+offset_left = -374.0
+offset_top = -173.0
+offset_right = 106.0
+offset_bottom = -78.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 40
@@ -174,6 +174,7 @@ alignment = 1
 layout_mode = 2
 size_flags_horizontal = 4
 text = "P1
+
 W / S"
 label_settings = SubResource("LabelSettings_wu84c")
 horizontal_alignment = 1
@@ -183,15 +184,43 @@ vertical_alignment = 1
 layout_mode = 2
 size_flags_horizontal = 4
 text = "P2
+
 down / up"
 label_settings = SubResource("LabelSettings_wu84c")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="pause_help_text" type="Label" parent="help_panel/player_help" unique_id=941539721]
+[node name="player_help2" type="HBoxContainer" parent="help_panel" unique_id=647906490]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -163.0
+offset_top = -57.0
+offset_right = 317.0
+offset_bottom = 38.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 40
+alignment = 1
+
+[node name="fullscreen_help_text" type="Label" parent="help_panel/player_help2" unique_id=833300356]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Tela Cheia
+
+F11"
+label_settings = SubResource("LabelSettings_wu84c")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="pause_help_text" type="Label" parent="help_panel/player_help2" unique_id=1267568230]
 layout_mode = 2
 size_flags_horizontal = 4
 text = "Pausar
+
 esc"
 label_settings = SubResource("LabelSettings_wu84c")
 horizontal_alignment = 1
