@@ -4,7 +4,7 @@ Aprendendo desenvolvimento de jogos recriando clássicos!
 
 - Pong ✔️
 - Asteroids
-- Pacman
+- Pacman (loading...)
 - Tetris
 - Street Fight
 - "Pokemon" (game boy)
