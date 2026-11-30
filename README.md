@@ -2,7 +2,7 @@
 
 Aprendendo desenvolvimento de jogos recriando clássicos!
 
-- Pong (loading...)
+- Pong ✔️
 - Asteroids
 - Pacman
 - Tetris
